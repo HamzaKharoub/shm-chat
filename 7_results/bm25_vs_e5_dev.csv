@@ -1,0 +1,13 @@
+id,question,gold,BM25_rank,e5_rank,hybrid_rank,better,BM25_top1,e5_top1,hybrid_top1
+q03,Hvad gør jeg ved lav løberingsvandring?,6.4,8,4,5,e5 better,OV87-GENEREL-07 6.3,OV87-GENEREL-07 6.3,OV87-GENEREL-07 6.3
+q06,hvad gør jeg ved en rød plet på ovn 87?,6,1,2,1,BM25 better,OV87-GENEREL-08 6,OV87-GENEREL-08 2,OV87-GENEREL-08 6
+q09,Blokeret udskillecyklon,6.1,8,2,3,e5 better,OV87-GENEREL-02 6.5.10,OV87-CYKLON-03 6,OV87-CYKLON-03 6
+q14,Hvornår stopper fjernvarmepumpen efter den er valgt ud?,6,10,1,2,e5 better,CM-CM-03 6,HVOV-VG02-02 6,OV87-KMX-03 6.2
+q17,Hvad gør jeg ved en brand i cashew skaller?,7.1,1,1,1,same,ADM-RÅM-Håndtering a 7.1,ADM-RÅM-Håndtering a 7.1,ADM-RÅM-Håndtering a 7.1
+q22,SKAL driftslederen virkelig være med til at tænde en ovn?,"6.3, 6.6",32,34,45,BM25 better,HVOV-OV7X-05 6.5,HVOV-OV7X-04 7,HVOV-OV7X-04 7
+q23,Hvor hurtigt kan man stoppe RGV’en efter optænding?,"6.3, 6.6",5,4,5,e5 better,HVOV-OV76-01 6.2,HVOV-OV7X-02 6.7,HVOV-OV7X-02 6.7
+q24,Find en tegning af hvordan man kører en ovn op!,"6.3, 6.6",46,3,2,e5 better,OV87-GENEREL-10 Check  1,HVOV-OV7X-14 6.7,OV87-GENEREL-09 6.3
+q25,Hvad er det vigtigste at huske ved energiforbruget?!,"6.3, 6.6",1,4,1,BM25 better,HVOV-OV7X-02 6.6,HVOV-OV7X-21 6.8,HVOV-OV7X-02 6.6
+q28,Høj støvemission OVN 87,6.1,5,9,6,BM25 better,OV87-GENEREL-11 6,OV87-EMIS-03 6.1,OV87-EMIS-03 6.1
+q31,Lav løberingsvandring OVN 87,"6.3, 6.4",1,2,1,BM25 better,OV87-GENEREL-07 6.3,OV87-GENEREL-07 6.2,OV87-GENEREL-07 6.3
+q32,Høj klor GMF,6,3,2,4,e5 better,OV87-KEMI-02 1,OV87-KEMI-02 2,OV87-KEMI-02 1

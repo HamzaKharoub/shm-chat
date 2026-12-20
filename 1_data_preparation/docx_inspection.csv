@@ -1,0 +1,79 @@
+file,paragraphs,list_paragraphs,max_list_depth,struck_runs,struck_words,struck_paragraph_marks,highlight_words,tracked_ins,tracked_del,words_in_deletions,tables,images,textboxes,list_types,heading_numbering,highlight
+SPP-DK-ADM-GENERELT-01_SPP skabelon.docx,154,76,2,0,0,0,0,0,0,0,1,0,0,{'bullet': 76},"{'(not auto-numbered)': 1, 'decimal': 13}",{}
+SPP-DK-ADM-RÅM-Håndtering af cashew nøddeskaller.docx,63,8,1,0,0,0,0,0,0,0,1,1,0,{'bullet': 8},"{'(not auto-numbered)': 1, 'decimal': 11}",{}
+SPP-DK-CM-CM-01_Overvågning og optimering af CM drift.docx,73,10,2,0,0,0,0,0,0,0,1,1,0,"{'bullet': 6, 'decimal': 4}","{'(not auto-numbered)': 1, 'decimal': 9}",{}
+SPP-DK-CM-CM-03_Pakning og pakningstendenser på cementmøller.docx,100,35,1,0,0,0,0,0,0,0,1,0,0,"{'bullet': 20, 'decimal': 15}","{'(not auto-numbered)': 2, 'decimal': 8}",{}
+SPP-DK-CM-CM-05_Renkøring af cementmøller.docx,96,4,1,0,0,0,0,0,0,0,1,0,0,{'bullet': 4},"{'(not auto-numbered)': 1, 'decimal': 13}",{}
+SPP-DK-CM-CM-06_Crash-stop.docx,85,11,2,0,0,0,0,0,0,0,2,0,0,{'bullet': 11},"{'(not auto-numbered)': 1, 'decimal': 11}",{}
+SPP-DK-CM-CM-07_Typeskift.docx,56,0,0,0,0,0,0,0,0,0,1,1,0,{},"{'(not auto-numbered)': 1, 'decimal': 10}",{}
+SPP-DK-CM-CM-10_Formalingstest.docx,73,14,1,0,0,0,0,0,0,0,1,0,0,{'bullet': 14},"{'(not auto-numbered)': 1, 'decimal': 11}",{}
+SPP-DK-CM-CM-11_Mølleinspektion.docx,65,10,1,0,0,0,0,0,0,0,1,0,0,{'bullet': 10},"{'(not auto-numbered)': 1, 'decimal': 11}",{}
+SPP-DK-CM-CM-12_Valseopstart.docx,50,1,1,0,0,0,0,0,0,0,1,0,0,{'bullet': 1},"{'(not auto-numbered)': 1, 'decimal': 11}",{}
+SPP-DK-CM-CM02-01_Opstart af CM2.docx,70,10,1,0,0,0,0,0,0,0,1,0,0,{'decimal': 10},"{'(not auto-numbered)': 1, 'decimal': 8}",{}
+SPP-DK-CM-CM04-01_Opstart af CM4.docx,65,10,1,0,0,0,0,0,0,0,1,0,0,{'decimal': 10},"{'(not auto-numbered)': 1, 'decimal': 8}",{}
+SPP-DK-CM-CM65-01_Opstart af CM65.docx,69,17,3,0,0,0,0,0,0,0,1,0,0,"{'decimal': 10, 'lowerLetter': 5, 'lowerRoman': 2}","{'(not auto-numbered)': 1, 'decimal': 7}",{}
+SPP-DK-CM-CM710-01_Opstart af CM710.docx,70,21,3,0,0,0,0,0,0,0,1,0,0,"{'decimal': 11, 'lowerLetter': 5, 'lowerRoman': 5}","{'(not auto-numbered)': 1, 'decimal': 7}",{}
+SPP-DK-CM-CM89-01_Opstart af CM89.docx,69,18,3,0,0,0,0,0,0,0,1,0,0,"{'decimal': 11, 'lowerLetter': 5, 'lowerRoman': 2}","{'(not auto-numbered)': 1, 'decimal': 7}",{}
+SPP-DK-HVOV-GENERELT-02_Oplæring Hvide Ovne - Emneliste.docx,168,78,1,0,0,0,0,0,0,0,2,0,0,{'bullet': 78},"{'(not auto-numbered)': 1, 'decimal': 9}",{}
+SPP-DK-HVOV-GENERELT-05_Brug af Off-White Silo 228.docx,63,3,1,0,0,0,0,0,0,0,1,0,0,{'bullet': 3},"{'(not auto-numbered)': 1, 'decimal': 10}",{}
+SPP-DK-HVOV-KM07-01_KM7 Almindelig drift.docx,121,34,2,0,0,0,0,0,0,0,1,0,0,{'bullet': 34},"{'(not auto-numbered)': 1, 'decimal': 18}",{}
+SPP-DK-HVOV-KM07-02_KM7 Renkøring og lokalbetjening af valser.docx,92,33,2,0,0,0,0,0,0,0,1,18,0,"{'bullet': 14, 'decimal': 16, 'lowerLetter': 3}","{'(not auto-numbered)': 1, 'decimal': 10}",{}
+SPP-DK-HVOV-KM07-03_Finkulslager og aktionsgrænser.docx,76,14,2,0,0,0,0,0,0,0,1,0,0,{'bullet': 14},"{'(not auto-numbered)': 1, 'decimal': 11}",{}
+SPP-DK-HVOV-OV74-01_Høj støv-emission og evt ovnstop.docx,64,8,1,0,0,0,0,0,0,0,1,0,0,"{'decimal': 4, 'bullet': 4}","{'(not auto-numbered)': 1, 'decimal': 11}",{}
+SPP-DK-HVOV-OV76-01_Høj støv-emission og evt et-kammerdrift.docx,102,27,3,0,0,0,0,0,0,0,1,0,0,"{'decimal': 4, 'bullet': 23}","{'(not auto-numbered)': 1, 'decimal': 12}",{}
+SPP-DK-HVOV-OV78-01_Høj støv-emission og evt et-kammerdrift.docx,100,27,3,0,0,0,77,0,0,0,1,0,0,"{'decimal': 4, 'bullet': 23}","{'(not auto-numbered)': 1, 'decimal': 12}",{'yellow': 19}
+SPP-DK-HVOV-OV7X-02_Genstart af ovn (tom eller fuld).docx,143,57,3,0,0,0,0,0,0,0,1,0,0,{'bullet': 57},"{'(not auto-numbered)': 1, 'decimal': 17}",{}
+SPP-DK-HVOV-OV7X-03_Opretning af hovedbrænder.docx,71,13,2,0,0,0,0,0,0,0,1,0,0,{'bullet': 13},"{'(not auto-numbered)': 1, 'decimal': 13}",{}
+SPP-DK-HVOV-OV7X-04_Opstart af Hvid Ovn.docx,64,21,1,0,0,0,11,0,0,0,1,0,0,"{'decimal': 19, 'bullet': 2}","{'(not auto-numbered)': 1, 'decimal': 8}",{'yellow': 1}
+SPP-DK-HVOV-OV7X-05_Oliebrænder og -pumper.docx,124,10,2,13,176,2,0,0,0,0,1,0,0,{'bullet': 10},"{'(not auto-numbered)': 1, 'decimal': 18}",{'shd:FFFF00': 4}
+"SPP-DK-HVOV-OV7X-06_Emissioner (CO, NOx, SO2, HCL).docx",157,65,4,0,0,0,2,0,0,0,1,0,0,{'bullet': 65},"{'(not auto-numbered)': 1, 'decimal': 15}",{'yellow': 1}
+SPP-DK-HVOV-OV7X-07_Længdeforskydning og bæreruller.docx,111,30,3,0,0,0,0,0,0,0,2,0,0,"{'bullet': 6, 'decimal': 6, 'lowerLetter': 11, 'lowerRoman': 7}","{'(not auto-numbered)': 1, 'decimal': 12}",{}
+SPP-DK-HVOV-OV7X-08_Test af Pfister under opvarmning af ovn.docx,75,23,2,0,0,0,0,0,0,0,1,0,0,{'bullet': 23},"{'(not auto-numbered)': 1, 'decimal': 12}",{}
+"SPP-DK-HVOV-OV7X-12_BA09, Slamringledning og -pumper.docx",90,16,2,0,0,0,0,0,0,0,1,1,0,"{'bullet': 4, 'decimal': 4, 'lowerLetter': 8}","{'(not auto-numbered)': 1, 'decimal': 12}",{}
+SPP-DK-HVOV-OV7X-13_Stoppet elfilterstøvtransport.docx,74,15,2,0,0,0,0,0,0,0,1,0,0,{'bullet': 15},"{'(not auto-numbered)': 1, 'decimal': 13}",{}
+SPP-DK-HVOV-OV7X-14_Ustabil Hvid Ovndrift og Skylning.docx,170,51,3,0,0,0,0,0,0,0,1,0,0,"{'bullet': 34, 'decimal': 7, 'lowerLetter': 10}","{'(not auto-numbered)': 1, 'decimal': 18}",{}
+"SPP-DK-HVOV-OV7X-17_Ovnstop (Akut, kort og langt stop).docx",89,28,2,0,0,0,0,0,0,0,1,0,0,"{'bullet': 7, 'decimal': 15, 'lowerLetter': 6}","{'(not auto-numbered)': 1, 'decimal': 14}",{}
+SPP-DK-HVOV-OV7X-21_Genstart af ovn (tom eller fuld) - Hovedbrænder med naturgas.docx,221,106,3,1,19,1,6,0,0,0,1,0,0,{'bullet': 106},"{'(not auto-numbered)': 1, 'decimal': 21}",{'yellow': 1}
+SPP-DK-HVOV-VG01-02_Køling af kedel (forud for rep-rens) ved solo ovndrift.docx,66,7,2,0,0,0,0,0,0,0,2,0,0,{'bullet': 7},"{'(not auto-numbered)': 1, 'decimal': 8}",{}
+SPP-DK-HVOV-VG01-03_Rengøring af kagepresse.docx,48,0,0,0,0,0,0,0,0,0,1,0,0,{},"{'(not auto-numbered)': 1, 'decimal': 8}",{}
+SPP-DK-HVOV-VG02-01_Tømning af scrubbertank.docx,107,19,2,0,0,1,0,0,0,0,2,0,0,{'bullet': 19},"{'(not auto-numbered)': 2, 'decimal': 17}",{}
+SPP-DK-HVOV-VG02-02_Drift af VG2 ved kort stop på ovn 76.docx,54,11,3,0,0,0,0,0,0,0,1,0,0,"{'decimal': 5, 'bullet': 6}","{'(not auto-numbered)': 1, 'decimal': 8}",{}
+SPP-DK-HVOV-VG48-01_Tømning af scrubbertank.docx,72,15,2,0,0,0,0,0,0,0,2,0,0,{'bullet': 15},"{'(not auto-numbered)': 1, 'decimal': 10}",{}
+SPP-DK-OV87-BYPASS-02_Bypass_drift_og_optimering.docx,100,10,1,0,0,0,0,0,0,0,1,16,0,{'bullet': 10},"{'(not auto-numbered)': 1, 'decimal': 19}",{}
+SPP-DK-OV87-BYPASS-03_Længere stop på bypass.docx,56,6,1,0,0,0,0,0,0,0,1,0,0,{'bullet': 6},"{'(not auto-numbered)': 1, 'decimal': 11}",{}
+SPP-DK-OV87-CYKLON-02_Stop af ID ventilator.docx,50,8,1,0,0,0,0,0,0,0,1,0,0,{'bullet': 8},"{'(not auto-numbered)': 2, 'decimal': 8}",{}
+SPP-DK-OV87-CYKLON-03_Udskillecyklon_ophobning.docx,93,20,2,0,0,0,0,0,0,0,1,2,2,{'bullet': 20},"{'(not auto-numbered)': 10, 'decimal': 8}",{}
+SPP-DK-OV87-ELFILTER-01_Støvemission.docx,69,11,3,0,0,0,0,0,0,0,1,0,0,{'bullet': 11},"{'(not auto-numbered)': 1, 'decimal': 10}",{}
+SPP-DK-OV87-EMIS-01_Håndtering af CO emission.docx,70,0,0,0,0,0,0,0,0,0,1,0,0,{},"{'(not auto-numbered)': 1, 'decimal': 14}",{}
+SPP-DK-OV87-EMIS-02_Fralukning af filterkammer - spjæld markeringer.docx,61,0,0,0,0,0,24,0,0,0,1,11,0,{},"{'(not auto-numbered)': 1, 'decimal': 9}",{'yellow': 5}
+SPP-DK-OV87-EMIS-03_Emissionsgrænser og håndtering.docx,111,8,1,0,0,0,0,0,0,0,1,0,0,{'bullet': 8},"{'(not auto-numbered)': 1, 'decimal': 21}",{}
+SPP-DK-OV87-EMIS-03_Fralukning af filterkammer - fremgangsmåde.docx,60,12,1,0,0,0,5,0,0,0,1,0,0,{'bullet': 12},"{'(not auto-numbered)': 1, 'decimal': 10}",{'yellow': 3}
+SPP-DK-OV87-GENEREL-01_Opvarmning.docx,176,59,2,0,0,0,0,0,0,0,1,1,0,{'decimal': 59},"{'(not auto-numbered)': 1, 'decimal': 20}",{}
+SPP-DK-OV87-GENEREL-02_Opstart.docx,152,35,3,0,0,0,0,0,0,0,1,0,0,{'decimal': 35},"{'(not auto-numbered)': 1, 'decimal': 23}",{}
+SPP-DK-OV87-GENEREL-03_Renkøring.docx,53,8,1,0,0,0,0,0,0,0,1,0,0,{'decimal': 8},"{'(not auto-numbered)': 1, 'decimal': 9}",{}
+SPP-DK-OV87-GENEREL-04_Stop.docx,93,33,1,0,0,0,0,0,0,0,1,0,0,{'decimal': 33},"{'(not auto-numbered)': 2, 'decimal': 12}",{}
+SPP-DK-OV87-GENEREL-05_Standard Process Inspection.docx,86,3,1,0,0,0,0,0,0,0,1,0,0,{'bullet': 3},"{'(not auto-numbered)': 1, 'decimal': 21}",{}
+SPP-DK-OV87-GENEREL-06_Holde ovn varm.docx,78,0,0,0,0,0,0,0,0,0,1,0,0,{},"{'(not auto-numbered)': 1, 'decimal': 12}",{}
+SPP-DK-OV87-GENEREL-07_Løberingsvandring.docx,64,8,2,0,0,0,0,0,0,0,1,0,0,{'decimal': 8},"{'(not auto-numbered)': 1, 'decimal': 11}",{}
+SPP-DK-OV87-GENEREL-08_Håndtering af rød plet.docx,104,5,2,0,0,0,0,0,0,0,2,1,0,{'bullet': 5},"{'(not auto-numbered)': 3, 'decimal': 11}",{}
+SPP-DK-OV87-GENEREL-09_Ovnposition.docx,64,0,0,0,0,0,0,0,0,0,1,0,0,{},"{'(not auto-numbered)': 1, 'decimal': 11}",{}
+SPP-DK-OV87-GENEREL-10 Check af proces.docx,254,129,3,0,0,0,0,0,0,0,1,0,0,{'bullet': 129},"{'(not auto-numbered)': 1, 'decimal': 50}",{}
+SPP-DK-OV87-GENEREL-10_Naturgas_BMS.docx,445,65,2,0,0,0,7,0,0,0,2,67,14,{'bullet': 65},"{'(not auto-numbered)': 1, 'decimal': 36}",{'yellow': 3}
+SPP-DK-OV87-GENEREL-11_Ustabil ovn.docx,74,8,1,0,0,0,0,0,0,0,1,0,0,{'bullet': 8},"{'(not auto-numbered)': 1, 'decimal': 15}",{}
+SPP-DK-OV87-HB-01_Hovedbrænder kontrol og opretning.docx,77,14,2,0,0,0,0,0,0,0,1,4,0,{'bullet': 14},"{'(not auto-numbered)': 3, 'decimal': 11}",{}
+SPP-DK-OV87-HB-02_Hovedbrænder justering.docx,92,3,1,0,0,0,0,0,0,0,1,8,0,{'bullet': 3},"{'(not auto-numbered)': 2, 'decimal': 19}",{}
+SPP-DK-OV87-HB-03_Naturgas.docx,127,29,2,0,0,0,0,0,0,0,1,1,0,"{'bullet': 27, 'decimal': 2}","{'(not auto-numbered)': 5, 'decimal': 14}",{}
+SPP-DK-OV87-KEMI-01_Aktion ved høj Klor og SO3 i cyklon.docx,89,20,2,0,0,0,0,0,0,0,1,0,0,{'bullet': 20},"{'(not auto-numbered)': 1, 'decimal': 11}",{}
+SPP-DK-OV87-KEMI-02_Aktion ved høj Klor GMF.docx,96,23,2,0,0,0,61,0,0,0,1,0,0,{'bullet': 23},"{'(not auto-numbered)': 1, 'decimal': 16}",{'yellow': 13}
+"SPP-DK-OV87-KEMI-02_Skift af fluoridkilde - aluspar, fluorspar.docx",71,12,2,0,0,0,0,0,0,0,1,0,0,{'bullet': 12},"{'(not auto-numbered)': 1, 'decimal': 10}",{}
+SPP-DK-OV87-KMX-01_CO i kulsiloer.docx,58,7,1,0,0,0,0,0,0,0,1,0,0,{'bullet': 7},"{'(not auto-numbered)': 1, 'decimal': 10}",{}
+SPP-DK-OV87-KMX-02_Renkørsel af kulmøller med støv.docx,57,10,2,0,0,0,0,0,0,0,1,0,0,"{'decimal': 7, 'lowerLetter': 1, 'bullet': 2}","{'(not auto-numbered)': 1, 'decimal': 10}",{}
+"SPP-DK-OV87-KMX-03_Drift, start, stop af KM4 og KM5.docx",90,27,2,0,0,0,0,0,0,0,1,0,0,{'bullet': 27},"{'(not auto-numbered)': 1, 'decimal': 16}",{}
+SPP-DK-OV87-KØLER-01_Optimering af kølerdrift.docx,177,9,3,0,0,0,0,0,0,0,2,0,0,{'decimal': 9},"{'(not auto-numbered)': 1, 'decimal': 8}",{}
+SPP-DK-OV87-KØLER-03_Folaxfilter overbelastet.docx,72,16,2,0,0,0,0,0,0,0,1,0,0,{'bullet': 16},"{'(not auto-numbered)': 1, 'decimal': 11}",{}
+SPP-DK-OV87-KØLER-04_Forurening af hydraulik Crossbar.docx,44,2,1,0,0,0,0,0,0,0,1,0,0,{'bullet': 2},"{'(not auto-numbered)': 1, 'decimal': 9}",{}
+SPP-DK-SL-HVSM-01_Opstart af den hvide linje.docx,61,3,1,0,0,0,0,0,0,0,1,0,0,{'bullet': 3},"{'(not auto-numbered)': 1, 'decimal': 11}",{}
+SPP-DK-SL-SM06-01_Pakket sandmølle 6.docx,50,5,2,0,0,0,0,0,0,0,1,0,0,{'bullet': 5},"{'(not auto-numbered)': 1, 'decimal': 10}",{}
+SPP-DK-SL-SM17-01_Renkøring af den hvide linje.docx,63,0,0,0,0,0,0,0,0,0,1,0,0,{},"{'(not auto-numbered)': 1, 'decimal': 11}",{}
+SPP-DK-SL-TR-01_Optimering af vandprocent fra slemmetromler.docx,59,4,2,0,0,0,0,0,0,0,1,0,0,"{'decimal': 3, 'bullet': 1}","{'(not auto-numbered)': 1, 'decimal': 8}",{}
+SPP-DK-SL-TRxx-02_Renkøring og stop af tromler.docx,48,0,0,0,0,0,0,0,0,0,1,0,0,{},"{'(not auto-numbered)': 1, 'decimal': 8}",{}

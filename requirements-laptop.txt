@@ -1,0 +1,10 @@
+# Laptop stage (Windows, Python 3.12): document processing, chunking, BM25, E5 and BGE-M3.
+# Versions as installed on the laptop used for the project (from pip freeze, cut to the packages the scripts import).
+lxml==5.3.1
+numpy==2.2.6
+pypdf==6.21.4
+sentence-transformers==6.2.0
+torch==2.9.1
+transformers==5.22.1
+# Only for 1_data_preparation/docx_to_pdf_batch.py (needs Microsoft Word on Windows):
+pywin32==306

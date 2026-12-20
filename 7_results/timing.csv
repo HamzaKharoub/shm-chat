@@ -1,0 +1,8 @@
+time,tag,method,n_questions,median_s,mean_s,p95_s,max_s,chunks_file,model,reranker,processor,python
+2026-11-14 14:57:47,timing,bm25,12,0.0008,0.0007,0.0013,0.0013,chunks_heading_200w_notemplate.jsonl,intfloat/multilingual-e5-large,,"Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",3.12.5
+2026-11-14 14:57:50,timing,dense,12,0.2109,0.2193,0.2792,0.2805,chunks_heading_200w_notemplate.jsonl,intfloat/multilingual-e5-large,,"Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",3.12.5
+2026-11-14 14:57:52,timing,hybrid,12,0.2149,0.2117,0.2495,0.2515,chunks_heading_200w_notemplate.jsonl,intfloat/multilingual-e5-large,,"Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",3.12.5
+2026-11-14 15:00:45,with_rerank,bm25,12,0.0009,0.0023,0.0076,0.0104,chunks_heading_200w_notemplate.jsonl,intfloat/multilingual-e5-large,BAAI/bge-reranker-v2-m3,"Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",3.12.5
+2026-11-14 15:00:49,with_rerank,dense,12,0.2701,0.2967,0.3595,0.4861,chunks_heading_200w_notemplate.jsonl,intfloat/multilingual-e5-large,BAAI/bge-reranker-v2-m3,"Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",3.12.5
+2026-11-14 15:00:52,with_rerank,hybrid,12,0.245,0.2474,0.2996,0.3113,chunks_heading_200w_notemplate.jsonl,intfloat/multilingual-e5-large,BAAI/bge-reranker-v2-m3,"Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",3.12.5
+2026-11-14 15:08:29,with_rerank,hybrid+rerank@30,12,38.9406,38.0822,44.0943,44.2478,chunks_heading_200w_notemplate.jsonl,intfloat/multilingual-e5-large,BAAI/bge-reranker-v2-m3,"Intel64 Family 6 Model 126 Stepping 5, GenuineIntel",3.12.5

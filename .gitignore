@@ -1,0 +1,27 @@
+# Company data and everything derived from its text (kept out of the repository, see data/README.md)
+*.docx
+*.pdf
+md_out/
+chunks/
+questions.csv
+questions.jsonl
+questions_check.csv
+label_audit.csv
+gen_*.jsonl
+gen_*.meta.json
+gen_*_grading.csv
+grading_*.xlsx
+ranking_*.jsonl
+*.log
+!6_final_configuration/test_runs.log
+
+# Large or rebuildable files
+*.npz
+hf_cache/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Work folder made by setup_workdir.sh
+work/

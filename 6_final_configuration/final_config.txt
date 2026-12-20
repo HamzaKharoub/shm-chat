@@ -1,0 +1,12 @@
+SPPChat - final configuration, written down before the test set is run once (date: 2026-12-08)
+
+Data         chunks/chunks_heading_200w_notemplate.jsonl ; questions.jsonl (test split = the questions not used for development)
+Retrieval    hybrid: BM25 (k1=2.0, b=0.5, 5-letter prefix) + dense F2LLM-v2-1.7B, fused with RRF (k=60);
+             reranker BAAI/bge-reranker-v2-m3 over the top 30
+Context      the top 3 sections of the ranking are handed to the generator
+Generator    Qwen/Qwen3-14B (Apache 2.0), 4-bit (bitsandbytes), one 24 GB L4 (NFR-5), thinking off, greedy decoding
+Prompt       "full" (asks for all steps, numbers, limits, warnings and conditions), answer as JSON {fundet, svar, kilder}
+Hit rule     a chunk is a hit if its section equals the gold section or lies below it (same for every method)
+Run          once, with --final; commands: stage3_test_retrieve.sh then stage3_test_gen.sh
+Why these    chosen on the dev questions (12); k=3 over k=5 and the full prompt over the short one were chosen after seeing dev
+             results (post hoc, small n); the reranker was kept after the pre-registered rule was dropped (post hoc)

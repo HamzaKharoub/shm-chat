@@ -1,0 +1,13 @@
+id,split,question,gold,gold_doc,rank_of_first_hit,top1_chunk,n_relevant_chunks
+q03,dev,Hvad gør jeg ved lav løberingsvandring?,6.4,SPP-DK-OV87-GENEREL-07,8,SPP-DK-OV87-GENEREL-07#6.3,2
+q06,dev,hvad gør jeg ved en rød plet på ovn 87?,6,SPP-DK-OV87-GENEREL-08,1,SPP-DK-OV87-GENEREL-08#6+1,1
+q09,dev,Blokeret udskillecyklon,6.1,SPP-DK-OV87-CYKLON-03,8,SPP-DK-OV87-GENEREL-02#6.5.10,3
+q14,dev,Hvornår stopper fjernvarmepumpen efter den er valgt ud?,6,SPP-DK-HVOV-VG02-02,9,SPP-DK-CM-CM-03#6,2
+q17,dev,Hvad gør jeg ved en brand i cashew skaller?,7.1,SPP-DK-ADM-RÅM-Håndtering af cashew nø,1,SPP-DK-ADM-RÅM-Håndtering af cashew nøddeskaller#7.1,1
+q22,dev,SKAL driftslederen virkelig være med til at tænde en ovn?,"6.3, 6.6",SPP-DK-HVOV-OV7X-02,,SPP-DK-HVOV-OV7X-05#6.3+6.4,5
+q23,dev,Hvor hurtigt kan man stoppe RGV’en efter optænding?,"6.3, 6.6",SPP-DK-HVOV-OV7X-02,5,SPP-DK-HVOV-OV7X-21#6.4,5
+q24,dev,Find en tegning af hvordan man kører en ovn op!,"6.3, 6.6",SPP-DK-HVOV-OV7X-02,,SPP-DK-OV87-GENEREL-10 Check af proces#1,5
+q25,dev,Hvad er det vigtigste at huske ved energiforbruget?!,"6.3, 6.6",SPP-DK-HVOV-OV7X-02,1,SPP-DK-HVOV-OV7X-02#6.6,5
+q28,dev,Høj støvemission OVN 87,6.1,SPP-DK-OV87-ELFILTER-01,6,SPP-DK-OV87-GENEREL-11#6,5
+q31,dev,Lav løberingsvandring OVN 87,"6.3, 6.4",SPP-DK-OV87-GENEREL-07,1,SPP-DK-OV87-GENEREL-07#6.3,4
+q32,dev,Høj klor GMF,6,SPP-DK-OV87-KEMI-02,4,SPP-DK-OV87-KEMI-02#1,6

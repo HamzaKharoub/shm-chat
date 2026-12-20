@@ -1,0 +1,8 @@
+id,doc_ids,gold,note
+q11,SPP-DK-HVOV-VG02-01;SPP-DK-HVOV-VG48-01,,"MATCHING: two SPPs describe emptying a scrubber tank; both accepted. Label unchanged"
+q12,SPP-DK-HVOV-VG02-01;SPP-DK-HVOV-VG48-01,,"MATCHING: two SPPs describe emptying a scrubber tank; both accepted. Label unchanged"
+q13,SPP-DK-HVOV-VG02-01,,"MATCHING: frost is only covered in VG02-01. Label unchanged"
+q20,,"2, 6.1","INVALID LABEL: original 6.3 does not exist in KM07-02; step 3 of 6.1 says the grinding table is run empty"
+q21,,"2, 6.2","INVALID LABEL: original 6.3 does not exist in KM07-02; 6.2 is Lokalbetjening af valser"
+q27,,6.5,"CONTENT ERROR: original 6.3 is the half-hour error; NH3 is 6.5 (EMIS-03 numbers 6.1-6.4 twice)"
+q30,,6.2,"NORMALISED: original 6.2.5 is item 5 of 6.2 (section.item convention)"

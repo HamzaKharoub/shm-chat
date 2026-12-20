@@ -1,0 +1,79 @@
+file,a_blip,v_imagedata,shapes_wsp,groups,drawings,picts,fallbacks
+SPP-DK-ADM-GENERELT-01_SPP skabelon,0,0,0,0,0,0,0
+SPP-DK-ADM-RÅM-Håndtering af cashew nøddeskaller,1,0,0,0,1,0,0
+SPP-DK-CM-CM-01_Overvågning og optimering af CM drift,1,0,0,0,1,0,0
+SPP-DK-CM-CM-03_Pakning og pakningstendenser på cementmølle,0,0,0,0,0,0,0
+SPP-DK-CM-CM-05_Renkøring af cementmøller,0,0,0,0,0,0,0
+SPP-DK-CM-CM-06_Crash-stop,0,0,0,0,0,0,0
+SPP-DK-CM-CM-07_Typeskift,1,0,0,0,1,0,0
+SPP-DK-CM-CM-10_Formalingstest,0,0,0,0,0,0,0
+SPP-DK-CM-CM-11_Mølleinspektion,0,0,0,0,0,0,0
+SPP-DK-CM-CM-12_Valseopstart,0,0,0,0,0,0,0
+SPP-DK-CM-CM02-01_Opstart af CM2,0,0,0,0,0,0,0
+SPP-DK-CM-CM04-01_Opstart af CM4,0,0,0,0,0,0,0
+SPP-DK-CM-CM65-01_Opstart af CM65,0,0,0,0,0,0,0
+SPP-DK-CM-CM710-01_Opstart af CM710,0,0,0,0,0,0,0
+SPP-DK-CM-CM89-01_Opstart af CM89,0,0,0,0,0,0,0
+SPP-DK-HVOV-GENERELT-02_Oplæring Hvide Ovne - Emneliste,0,0,0,0,0,0,0
+SPP-DK-HVOV-GENERELT-05_Brug af Off-White Silo 228,0,0,0,0,0,0,0
+SPP-DK-HVOV-KM07-01_KM7 Almindelig drift,0,0,0,0,0,0,0
+SPP-DK-HVOV-KM07-02_KM7 Renkøring og lokalbetjening af valse,6,6,0,0,12,6,6
+SPP-DK-HVOV-KM07-03_Finkulslager og aktionsgrænser,0,0,0,0,0,0,0
+SPP-DK-HVOV-OV74-01_Høj støv-emission og evt ovnstop,0,0,0,0,0,0,0
+SPP-DK-HVOV-OV76-01_Høj støv-emission og evt et-kammerdrift,0,0,0,0,0,0,0
+SPP-DK-HVOV-OV78-01_Høj støv-emission og evt et-kammerdrift,0,0,0,0,0,0,0
+SPP-DK-HVOV-OV7X-02_Genstart af ovn (tom eller fuld),0,0,0,0,0,0,0
+SPP-DK-HVOV-OV7X-03_Opretning af hovedbrænder,0,0,0,0,0,0,0
+SPP-DK-HVOV-OV7X-04_Opstart af Hvid Ovn,0,0,0,0,0,0,0
+SPP-DK-HVOV-OV7X-05_Oliebrænder og -pumper,0,0,0,0,0,0,0
+"SPP-DK-HVOV-OV7X-06_Emissioner (CO, NOx, SO2, HCL)",0,0,0,0,0,0,0
+SPP-DK-HVOV-OV7X-07_Længdeforskydning og bæreruller,0,0,0,0,0,0,0
+SPP-DK-HVOV-OV7X-08_Test af Pfister under opvarmning af ovn,0,0,0,0,0,0,0
+"SPP-DK-HVOV-OV7X-12_BA09, Slamringledning og -pumper",1,0,0,0,1,0,0
+SPP-DK-HVOV-OV7X-13_Stoppet elfilterstøvtransport,0,0,0,0,0,0,0
+SPP-DK-HVOV-OV7X-14_Ustabil Hvid Ovndrift og Skylning,0,0,0,0,0,0,0
+"SPP-DK-HVOV-OV7X-17_Ovnstop (Akut, kort og langt stop)",0,0,0,0,0,0,0
+SPP-DK-HVOV-OV7X-21_Genstart af ovn (tom eller fuld) - Hoved,0,0,0,0,0,0,0
+SPP-DK-HVOV-VG01-02_Køling af kedel (forud for rep-rens) ved,0,0,0,0,0,0,0
+SPP-DK-HVOV-VG01-03_Rengøring af kagepresse,0,0,0,0,0,0,0
+SPP-DK-HVOV-VG02-01_Tømning af scrubbertank,0,0,0,0,0,0,0
+SPP-DK-HVOV-VG02-02_Drift af VG2 ved kort stop på ovn 76,0,0,0,0,0,0,0
+SPP-DK-HVOV-VG48-01_Tømning af scrubbertank,0,0,0,0,0,0,0
+SPP-DK-OV87-BYPASS-02_Bypass_drift_og_optimering,2,0,7,0,9,7,7
+SPP-DK-OV87-BYPASS-03_Længere stop på bypass,0,0,0,0,0,0,0
+SPP-DK-OV87-CYKLON-02_Stop af ID ventilator,0,0,0,0,0,0,0
+SPP-DK-OV87-CYKLON-03_Udskillecyklon_ophobning,1,1,4,1,1,1,1
+SPP-DK-OV87-ELFILTER-01_Støvemission,0,0,0,0,0,0,0
+SPP-DK-OV87-EMIS-01_Håndtering af CO emission,0,0,0,0,0,0,0
+SPP-DK-OV87-EMIS-02_Fralukning af filterkammer - spjæld mark,3,2,6,2,6,5,5
+SPP-DK-OV87-EMIS-03_Emissionsgrænser og håndtering,0,0,0,0,0,0,0
+SPP-DK-OV87-EMIS-03_Fralukning af filterkammer - fremgangsma,0,0,0,0,0,0,0
+SPP-DK-OV87-GENEREL-01_Opvarmning,1,0,0,0,1,0,0
+SPP-DK-OV87-GENEREL-02_Opstart,0,0,0,0,0,0,0
+SPP-DK-OV87-GENEREL-03_Renkøring,0,0,0,0,0,0,0
+SPP-DK-OV87-GENEREL-04_Stop,0,0,0,0,0,0,0
+SPP-DK-OV87-GENEREL-05_Standard Process Inspection,0,0,0,0,0,0,0
+SPP-DK-OV87-GENEREL-06_Holde ovn varm,0,0,0,0,0,0,0
+SPP-DK-OV87-GENEREL-07_Løberingsvandring,0,0,0,0,0,0,0
+SPP-DK-OV87-GENEREL-08_Håndtering af rød plet,1,0,0,0,1,0,0
+SPP-DK-OV87-GENEREL-09_Ovnposition,0,0,0,0,0,0,0
+SPP-DK-OV87-GENEREL-10 Check af proces,0,0,0,0,0,0,0
+SPP-DK-OV87-GENEREL-10_Naturgas_BMS,13,2,29,2,39,28,28
+SPP-DK-OV87-GENEREL-11_Ustabil ovn,0,0,0,0,0,0,0
+SPP-DK-OV87-HB-01_Hovedbrænder kontrol og opretning,3,1,4,1,3,1,1
+SPP-DK-OV87-HB-02_Hovedbrænder justering,8,8,0,4,4,4,4
+SPP-DK-OV87-HB-03_Naturgas,1,0,0,0,1,0,0
+SPP-DK-OV87-KEMI-01_Aktion ved høj Klor og SO3 i cyklon,0,0,0,0,0,0,0
+SPP-DK-OV87-KEMI-02_Aktion ved høj Klor GMF,0,0,0,0,0,0,0
+"SPP-DK-OV87-KEMI-02_Skift af fluoridkilde - aluspar, fluorsp",0,0,0,0,0,0,0
+SPP-DK-OV87-KMX-01_CO i kulsiloer,0,0,0,0,0,0,0
+SPP-DK-OV87-KMX-02_Renkørsel af kulmøller med støv,0,0,0,0,0,0,0
+"SPP-DK-OV87-KMX-03_Drift, start, stop af KM4 og KM5",0,0,0,0,0,0,0
+SPP-DK-OV87-KØLER-01_Optimering af kølerdrift,0,0,0,0,0,0,0
+SPP-DK-OV87-KØLER-03_Folaxfilter overbelastet,0,0,0,0,0,0,0
+SPP-DK-OV87-KØLER-04_Forurening af hydraulik Crossbar,0,0,0,0,0,0,0
+SPP-DK-SL-HVSM-01_Opstart af den hvide linje,0,0,0,0,0,0,0
+SPP-DK-SL-SM06-01_Pakket sandmølle 6,0,0,0,0,0,0,0
+SPP-DK-SL-SM17-01_Renkøring af den hvide linje,0,0,0,0,0,0,0
+SPP-DK-SL-TR-01_Optimering af vandprocent fra slemmetromler,0,0,0,0,0,0,0
+SPP-DK-SL-TRxx-02_Renkøring og stop af tromler,0,0,0,0,0,0,0
